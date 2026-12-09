@@ -6,6 +6,9 @@
 import { chmodSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Why the kicker works: the first three beats list purchases the human made
+// for himself, so the final clause flips ownership — the cat does not complain
+// about the purchases, it has already taken them and is hiring a new human.
 const SENTENCE =
   "He bought a $400 ergonomic chair for his back, a $90 lamp for his mood, and a five-year plan for his life — I own all three now, and I am interviewing his replacement.";
 
